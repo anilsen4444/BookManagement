@@ -1,0 +1,6 @@
+@Book_LibraryManagment_HostAddress = http://localhost:5277
+
+GET {{Book_LibraryManagment_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
